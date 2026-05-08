@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tambahan sedikit untuk background dasar agar dark mode-nya menyatu */
+body {
+  background-color: #0f172a; 
+  color: #f8fafc;
+}
